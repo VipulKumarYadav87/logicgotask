@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<defaultsMap>
+    <entry>
+        <key>ads_global_enable</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>splash_ad_type</key>
+        <value>interstitial</value>
+    </entry>
+    <entry>
+        <key>home_interstitial_enable</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>home_interstitial_counter</key>
+        <value>3</value>
+    </entry>
+    <entry>
+        <key>banner_enable</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>native_enable</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>rewarded_enable</key>
+        <value>false</value>
+    </entry>
+    <entry>
+        <key>ad_priority</key>
+        <value>admob_first</value>
+    </entry>
+</defaultsMap>
